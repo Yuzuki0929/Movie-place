@@ -1,0 +1,39 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #111;
+  color: white;
+  padding: 10px 20px;
+}
+
+.logo {
+  font-family: "Cinzel", serif;
+  font-size: 1.4rem;
+}
+
+.nav-tabs {
+  display: flex;
+  gap: 20px;
+}
+
+.tab {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: background 180ms, color 180ms, transform 180ms;
+}
+
+.tab:hover {
+  color: #111;
+  background: #ffd70033;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 720px) {
+  .nav-tabs {
+    display: none; /* シンプルに非表示。将来ハンバーガーを追加可 */
+  }
+}
